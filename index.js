@@ -374,4 +374,4 @@ client.on('interactionCreate', async (interaction) => {
 
 // ================= TOKEN =================
 
-client.login('MTUwNDg5NDU1NzIxOTk4MzU2MQ.GPz-Dy.2lkxMM4lzhP_w4TwJ0WkardOotbm97uQ14BHMQ');
+client.login(process.env.TOKEN);
